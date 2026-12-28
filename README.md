@@ -21,3 +21,10 @@ This repository contains my Python NumPy practice exercises with real-time examp
 
 ## Learning Goal
 I am learning NumPy as part of my B.Tech CSE (AIML) journey and improving my Python programming and data analysis skills.
+
+
+## 🎓 Course Completion Certificate
+
+Successfully completed NumPy (Updated Syllabus) course from Sivasoft Technologies Private Limited.
+
+📄 [View My Certificate](Certificate.pdf)
